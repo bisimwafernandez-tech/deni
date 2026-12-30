@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Version une couleur pour les icônes « thématiques » d'Android 13+ : le système la teinte lui-même. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#000000"
+        android:fillType="evenOdd"
+        android:pathData="M38,36 h16 a18,18 0 0 1 0,36 h-16 z M46,44 v20 h8 a10,10 0 0 0 0,-20 z" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M55,49.4 a4.6,4.6 0 1 1 0,9.2 a4.6,4.6 0 1 1 0,-9.2 z" />
+</vector>
